@@ -21,7 +21,7 @@ func init() -> void:
 func enter() -> void:
 	enemy.invulnerable = true
 	_animation_finished = false
-	_direction = enemy.DIR_4[randi() % enemy.DIR_4.size()]
+	_direction = enemy.global_position.direction_to(enemy.player.global_position)
 	enemy.set_direction( _direction )
 	enemy.velocity = _direction * -knockback_speed
 	
@@ -36,6 +36,8 @@ func	 _on_animation_finished (_a : String) -> void:
 ## What happens when the enemy exits this State?
 func exit() -> void:
 	enemy.invulnerable = false
+	if enemy.animation_player.animation_finished.is_connected(_on_animation_finished):
+		enemy.animation_player.animation_finished.disconnect(_on_animation_finished)
 	pass
 
 
