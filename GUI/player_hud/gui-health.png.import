@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cewvmjopdv6e8"
-path="res://.godot/imported/gui-health.png-a10b03a792cb13e0abcbaf77253ec000.ctex"
+uid="uid://de1tjfgcoc1jg"
+path="res://.godot/imported/gui-health.png-aef036b7ece4ade13823322a2db2c0de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/gui-health.png"
-dest_files=["res://.godot/imported/gui-health.png-a10b03a792cb13e0abcbaf77253ec000.ctex"]
+source_file="res://GUI/player_hud/gui-health.png"
+dest_files=["res://.godot/imported/gui-health.png-aef036b7ece4ade13823322a2db2c0de.ctex"]
 
 [params]
 
