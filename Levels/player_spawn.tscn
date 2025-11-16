@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://ciybwafvomlff"]
+
+[ext_resource type="Texture2D" uid="uid://c8pdl4ob03fxb" path="res://Player/Sprites/PlayerSprite02.png" id="1_y6scc"]
+
+[node name="PlayerSpawn" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.6313726, 0.9843137, 0.43137255, 0.654902)
+position = Vector2(0, -20)
+texture = ExtResource("1_y6scc")
+hframes = 16
+vframes = 3

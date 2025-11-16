@@ -11,20 +11,20 @@ func _ready():
 		
 
 func GetTilemapBounds() -> Array[Vector2]:
-	# Step 1: Get the TileMapLayer node
-	var layer = $Layer1  # Replace with your actual layer name
-	if layer == null:
-		push_warning("Layer1 not found!")
+	# Step 1: Use the TileMap itself (this node)
+	var tilemap = self as TileMap
+	if tilemap == null:
+		push_warning("TileMap not found!")
 		return []
 
-	# Step 2: Get the used rectangle of tiles in the layer
-	var used_rect: Rect2i = layer.get_used_rect()
+	# Step 2: Get the used rectangle of tiles in the tilemap
+	var used_rect: Rect2i = tilemap.get_used_rect()
 	if used_rect.size == Vector2i.ZERO:
-		print("⚠️ No tiles found in Layer1!")
+		print("⚠️ No tiles found in TileMap!")
 		return []
 
 	# Convert cell coordinates to world coordinates safely
-	var tile_size: Vector2 = Vector2(layer.tile_set.tile_size)  # Vector2 for floats
+	var tile_size: Vector2 = Vector2(tilemap.tile_set.tile_size)  # Vector2 for floats
 	var top_left: Vector2 = Vector2(used_rect.position.x, used_rect.position.y) * tile_size
 	var bottom_right: Vector2 = Vector2(
 		used_rect.position.x + used_rect.size.x,
